@@ -1,0 +1,21 @@
+# build outputs
+*.o
+*.obj
+*.exe
+*.out
+erl-hub
+test_sarthak
+test_rishi
+test_dispatch
+build/
+
+# runtime data (created by the program on first run)
+data/*.dat
+data/*.tmp
+data/demo/
+
+# editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
